@@ -33,3 +33,7 @@
 ## 商业支持
 
 开源框架面向社区免费开放；企业级部署、安全合规、定制开发与 FDE（Forward Deployed Engineer）驻场服务，请通过官网 [aizmomo.com](https://aizmomo.com) 联系墨工智能。
+
+## License
+
+本项目采用 [Apache License 2.0](./LICENSE) 开源：允许商业使用、修改与再分发，需保留版权与许可声明。详见 [LICENSE](./LICENSE)。
