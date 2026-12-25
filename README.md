@@ -11,13 +11,20 @@
 - **可度量**：内置效果评估、成本与质量指标，持续迭代
 - **可扩展**：支持私有化部署，适配企业内部系统与模型
 
-## 规划模块
+## 模块导航
 
-- `agents/`：角色型 Agent 模板与提示词
-- `workflows/`：流程编排与多智能体协作
-- `integrations/`：企业系统连接器与工具
-- `evals/`：效果评估与质量基准
-- `examples/`：行业场景示例
+| 模块 | 内容 | 入口 |
+| --- | --- | --- |
+| docs/ | 参考架构与设计原则 | [参考架构](./docs/architecture.md) |
+| agents/ | 角色型 Agent 模板与提示词 | [Agents](./agents/README.md) |
+| workflows/ | 流程编排与多智能体协作 | [Workflows](./workflows/README.md) |
+| integrations/ | 企业系统连接器与工具 | [Integrations](./integrations/README.md) |
+| evals/ | 效果评估与质量基准 | [Evals](./evals/README.md) |
+| examples/ | 行业场景示例 | [Examples](./examples/README.md) |
+
+## 项目进展
+
+见 [ROADMAP.md](./ROADMAP.md)，贡献方式见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
 ## 参与共建
 
