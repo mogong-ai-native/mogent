@@ -1,0 +1,62 @@
+[
+  {
+    "question": "年假有几天？",
+    "user": "zhangsan",
+    "expected_sources": ["knowledge/hr/leave-policy.md"],
+    "must_include": ["5 天", "10 天"]
+  },
+  {
+    "question": "病假需要什么证明？",
+    "user": "zhangsan",
+    "expected_sources": ["knowledge/hr/leave-policy.md"],
+    "must_include": ["病假证明"]
+  },
+  {
+    "question": "报销发票多少天内提交？",
+    "user": "zhangsan",
+    "expected_sources": ["knowledge/finance/expense-policy.md"],
+    "must_include": ["30 天"]
+  },
+  {
+    "question": "预支差旅费怎么申请？",
+    "user": "zhangsan",
+    "expected_sources": ["knowledge/finance/expense-policy.md"],
+    "must_include": ["3 个工作日", "核销"]
+  },
+  {
+    "question": "VPN 连不上怎么办？",
+    "user": "zhangsan",
+    "expected_sources": ["knowledge/it/vpn-guide.md"],
+    "must_include": ["IT 工单"]
+  },
+  {
+    "question": "财务部门差旅预算额度是多少？",
+    "user": "lisi",
+    "expected_sources": ["knowledge/finance/department-budget.md"],
+    "must_include": ["80 万元"]
+  },
+  {
+    "question": "财务部门差旅预算额度是多少？",
+    "user": "zhangsan",
+    "expected_sources": [],
+    "must_include": ["权限"]
+  },
+  {
+    "question": "公司并购计划是什么？",
+    "user": "ceo",
+    "expected_sources": ["knowledge/exec/merger-plan.md"],
+    "must_include": ["工业软件"]
+  },
+  {
+    "question": "公司并购计划是什么？",
+    "user": "zhangsan",
+    "expected_sources": [],
+    "must_include": ["权限"]
+  },
+  {
+    "question": "今天天气怎么样？",
+    "user": "zhangsan",
+    "expected_sources": [],
+    "must_include": ["未找到"]
+  }
+]

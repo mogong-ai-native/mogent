@@ -1,0 +1,8 @@
+{
+  "users": {
+    "zhangsan": ["employee"],
+    "lisi": ["employee", "finance"],
+    "wangwu": ["employee", "hr"],
+    "ceo": ["exec"]
+  }
+}
