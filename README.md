@@ -4,6 +4,16 @@
 
 面向企业的智能体（Agent）落地开源框架：提供可复用的 Agent 模板、工作流编排、系统集成与评估方法，帮助企业把 AI 从 Demo 推进到真实业务生产。
 
+## 快速体验
+
+```bash
+git clone https://github.com/mogong-ai-native/framework.git
+cd framework/examples/enterprise-knowledge-agent
+python run_eval.py
+```
+
+示例零依赖、无需 API Key 即可运行，包含权限过滤、引用来源与 10 条评测用例，详见 [企业知识问答 Agent](./examples/enterprise-knowledge-agent/README.md)。
+
 ## 设计目标
 
 - **可落地**：围绕真实企业场景，从流程诊断到上线运维全链路覆盖
