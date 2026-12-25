@@ -7,8 +7,8 @@
 ## 快速体验
 
 ```bash
-git clone https://github.com/mogong-ai-native/framework.git
-cd framework/examples/enterprise-knowledge-agent
+git clone https://github.com/mogong-ai-native/mogent.git
+cd mogent/examples/enterprise-knowledge-agent
 python run_eval.py
 ```
 
